@@ -2,7 +2,7 @@
   "retailer": "mvr",
   "storeId": "weston",
   "source": "shopify_plus_mvrwholesale",
-  "checkedAt": "2026-11-30T16:28:17.662Z",
+  "checkedAt": "2026-12-01T23:23:44.574Z",
   "note": "MVR Cash & Carry 3655 Weston Rd — INSTOREPRICE from plus.mvrwholesale.com. Case packs kept.",
   "items": [
     {
@@ -41,7 +41,7 @@
         "packageSize": "6 EA",
         "price": 2.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:48.398Z",
+        "checkedAt": "2026-12-01T23:23:16.399Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/fruits-lemons-repack-6-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000000001354p.jpg?v=1790957182"
       },
@@ -61,7 +61,7 @@
         "price": 5.99,
         "unitPrice": 5.28,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:48.662Z",
+        "checkedAt": "2026-12-01T23:23:16.614Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/fruits-pears-bartlett-case-13-kg"
       },
       "notes": "Live MVR SKU price refresh",
@@ -95,7 +95,7 @@
         "price": 6.99,
         "unitPrice": 3.08,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:48.910Z",
+        "checkedAt": "2026-12-01T23:23:16.837Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-eggplant-repack-5-lbs",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000001117894p.jpg?v=1790957353"
       },
@@ -136,7 +136,7 @@
         "price": 9.99,
         "unitPrice": 8.81,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:49.165Z",
+        "checkedAt": "2026-12-01T23:23:17.061Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-peppers-red-repack-5-lbs-1",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000073160665p.jpg?v=1790957404"
       },
@@ -156,7 +156,7 @@
         "price": 4.99,
         "unitPrice": 2.2,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:49.445Z",
+        "checkedAt": "2026-12-01T23:23:17.288Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-potatoes-sweet-repack-5-lbs",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000001116584p_12483f83-848d-4734-a079-760a44084799.jpg?v=1790957352"
       },
@@ -191,7 +191,7 @@
         "price": 2.19,
         "unitPrice": 2.19,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:49.738Z",
+        "checkedAt": "2026-12-01T23:23:17.571Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/fruits-bananas-per-kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0026588300000p.jpg?v=1790958837"
       },
@@ -211,7 +211,7 @@
         "price": 5.99,
         "unitPrice": 9.98,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:50.012Z",
+        "checkedAt": "2026-12-01T23:23:17.823Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/fruits-kiwi-600-grams",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006623677303p.jpg?v=1790958424"
       },
@@ -229,7 +229,7 @@
         "packageSize": "3 EA",
         "price": 4.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:50.275Z",
+        "checkedAt": "2026-12-01T23:23:18.054Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-cucumbers-english-repack-3-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000001114597p.jpg?v=1790957342"
       },
@@ -249,7 +249,7 @@
         "price": 15.99,
         "unitPrice": 17.63,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:50.560Z",
+        "checkedAt": "2026-12-01T23:23:18.283Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-garlic-fresh-special-1-lbs"
       },
       "notes": "Live MVR SKU price refresh",
@@ -320,10 +320,10 @@
         "brand": "GAY LEA",
         "packageSize": "454GR",
         "parsedMassKg": 0.454,
-        "price": 5.79,
-        "unitPrice": 12.75,
+        "price": 5.39,
+        "unitPrice": 11.87,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:52.239Z",
+        "checkedAt": "2026-12-01T23:23:19.843Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/gay-lea-butter-unsalted-454gr",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006601390561p.jpg?v=1790958410"
       },
@@ -400,7 +400,7 @@
         "price": 5.99,
         "unitPrice": 4.4,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:52.791Z",
+        "checkedAt": "2026-12-01T23:23:20.294Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/tropicana-orange-juice-no-pulp-1-36lt",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0004850020554p.jpg?v=1790957741"
       },
@@ -449,7 +449,7 @@
         "price": 1.99,
         "unitPrice": 4.52,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:53.058Z",
+        "checkedAt": "2026-12-01T23:23:20.530Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/realemon-lemon-juice-440ml",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006591258103p.jpg?v=1790958403"
       },
@@ -528,7 +528,7 @@
         "price": 7.29,
         "unitPrice": 7.29,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:53.358Z",
+        "checkedAt": "2026-12-01T23:23:20.768Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/alasko-sliced-apples-1kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000000088194p_6c873617-495f-411e-b3b9-f3667faadd9e.jpg?v=1790957327"
       },
@@ -548,7 +548,7 @@
         "price": 4.99,
         "unitPrice": 4.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:53.619Z",
+        "checkedAt": "2026-12-01T23:23:20.995Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/alasko-iqf-sliced-banana-1kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000000000194p.jpg?v=1790957176"
       },
@@ -612,7 +612,7 @@
         "price": 2.99,
         "unitPrice": 3.3,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:54.671Z",
+        "checkedAt": "2026-12-01T23:23:21.953Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/alasko-chopped-spinach-2-lb",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000000000183p.jpg?v=1790957176"
       },
@@ -630,7 +630,7 @@
         "packageSize": "18EA",
         "price": 6.69,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:17.660Z",
+        "checkedAt": "2026-12-01T23:23:44.573Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/gray-ridge-white-eggs-extra-large-18ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006476734205p.jpg?v=1790958373"
       },
@@ -675,7 +675,7 @@
         "brand": "GRAY RIDGE",
         "price": 4.19,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:52.532Z",
+        "checkedAt": "2026-12-01T23:23:20.069Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/gray-ridge-eggs-white-large-1doz",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006476734300p.jpg?v=1790958372"
       },
@@ -767,7 +767,7 @@
         "price": 3.69,
         "unitPrice": 10.85,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:54.940Z",
+        "checkedAt": "2026-12-01T23:23:22.170Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/maher-products-12oz-black-ripple-wall-cup-25ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0062760301070p.jpg?v=1790958973"
       },
@@ -882,7 +882,7 @@
         "packageSize": "1EA",
         "price": 3.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:55.922Z",
+        "checkedAt": "2026-12-01T23:23:23.052Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/winco-silicone-oven-mitt-15in-1ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0084216911771p.jpg?v=1790959655"
       },
@@ -953,7 +953,7 @@
         "price": 4.29,
         "unitPrice": 9.46,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:56.165Z",
+        "checkedAt": "2026-12-01T23:23:23.266Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/maher-products-16oz-black-ripple-wall-cup-25ct",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0062760301072p.jpg?v=1790958973"
       },
@@ -1063,7 +1063,7 @@
         "price": 73.99,
         "unitPrice": 5.28,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:57.099Z",
+        "checkedAt": "2026-12-01T23:23:24.164Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/lynch-apple-strawberry-jam-14kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006280212592p.jpg?v=1790958267"
       },
@@ -1083,7 +1083,7 @@
         "price": 12.99,
         "unitPrice": 229.1,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:57.349Z",
+        "checkedAt": "2026-12-01T23:23:24.509Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/maher-products-clear-dome-lid-for-bagasse-bowl-24-32oz-50ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0062760300601p.jpg?v=1790958953"
       },
@@ -1142,7 +1142,7 @@
         "price": 32.49,
         "unitPrice": 5.16,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:57.626Z",
+        "checkedAt": "2026-12-01T23:23:24.778Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/ace-bakery-demi-baguette-45x140-gr",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/2062852301291p.jpg?v=1790960525"
       },
@@ -1219,7 +1219,7 @@
         "packageSize": "100EA",
         "price": 2.09,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:57.891Z",
+        "checkedAt": "2026-12-01T23:23:25.004Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/touch-bamboo-paddle-3in-100ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0062565982883p.jpg?v=1790958934"
       },
@@ -1328,9 +1328,9 @@
         "name": "FRUITS - CANTALOUPES EACH 1 EA",
         "brand": "FRUITS",
         "packageSize": "1 EA",
-        "price": 8.99,
+        "price": 7.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:58.845Z",
+        "checkedAt": "2026-12-01T23:23:25.889Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/fruits-sweet-cantaloupes-1-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000013212245p.jpg?v=1790957386"
       },
@@ -1363,7 +1363,7 @@
         "packageSize": "3 EA",
         "price": 6.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:59.091Z",
+        "checkedAt": "2026-12-01T23:23:26.104Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-celery-repack-3-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000001114577p.jpg?v=1790957342"
       },
@@ -1408,10 +1408,10 @@
         "brand": "CIBONA",
         "packageSize": "4LT",
         "parsedMassKg": 4,
-        "price": 23.49,
-        "unitPrice": 5.87,
+        "price": 21.49,
+        "unitPrice": 5.37,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:59.372Z",
+        "checkedAt": "2026-12-01T23:23:26.329Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/cibona-ranch-dressing-4lt",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006090344410p.jpg?v=1790958151"
       },
@@ -1445,7 +1445,7 @@
         "packageSize": "3EA 3 EA",
         "price": 5.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:59.624Z",
+        "checkedAt": "2026-12-01T23:23:26.548Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-cilantro-repack-3-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000001114785p.jpg?v=1790957346"
       },
@@ -1478,7 +1478,7 @@
         "packageSize": "5 PK",
         "price": 12.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:27:59.872Z",
+        "checkedAt": "2026-12-01T23:23:26.769Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/talthi-clear-party-tray-12x12-in-5-pk",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0084081700320p.jpg?v=1790959638"
       },
@@ -1632,7 +1632,7 @@
         "price": 32.49,
         "unitPrice": 1.62,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:00.131Z",
+        "checkedAt": "2026-12-01T23:23:26.984Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/redpath-dark-brown-sugar-20kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006284763260p.jpg?v=1790958301"
       },
@@ -1713,7 +1713,7 @@
         "price": 66.49,
         "unitPrice": 586.34,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:00.387Z",
+        "checkedAt": "2026-12-01T23:23:27.204Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/dart-16-24oz-dome-lid-with-wide-hole-10x100-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0004159499476p.jpg?v=1790957719"
       },
@@ -1749,7 +1749,7 @@
         "price": 2.09,
         "unitPrice": 2.32,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:00.645Z",
+        "checkedAt": "2026-12-01T23:23:27.431Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/unico-fettuccine-900gr",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006780000544p.jpg?v=1790958501"
       },
@@ -1790,7 +1790,7 @@
         "price": 6.29,
         "unitPrice": 1.57,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:00.915Z",
+        "checkedAt": "2026-12-01T23:23:27.645Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/eco-chemlabs-floor-cleaner-lavender-4lt",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0079993245526p.jpg?v=1790959490"
       },
@@ -1939,7 +1939,7 @@
         "price": 4.99,
         "unitPrice": 39.92,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:01.194Z",
+        "checkedAt": "2026-12-01T23:23:27.866Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/santa-lucia-buffalo-mozzarella-125gr",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0062778300331p.jpg?v=1790958983"
       },
@@ -2065,7 +2065,7 @@
         "price": 8.29,
         "unitPrice": 4.14,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:01.483Z",
+        "checkedAt": "2026-12-01T23:23:28.079Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/alasko-butternut-squash-diced-2kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000000088830p.jpg?v=1790957331"
       },
@@ -2206,7 +2206,7 @@
         "price": 4.99,
         "unitPrice": 2.5,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:01.736Z",
+        "checkedAt": "2026-12-01T23:23:28.301Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/alasko-diced-carrots-2kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000000010700p.jpg?v=1790957208"
       },
@@ -2347,7 +2347,7 @@
         "price": 24.99,
         "unitPrice": 1.51,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:01.998Z",
+        "checkedAt": "2026-12-01T23:23:28.526Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/gatorade-zero-variety-28x591-ml",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0005727116282p.jpg?v=1790957872"
       },
@@ -2466,7 +2466,7 @@
         "price": 3.99,
         "unitPrice": 39.9,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:02.250Z",
+        "checkedAt": "2026-12-01T23:23:28.775Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-goldenberries-repack-200-g"
       },
       "notes": "Live MVR SKU price refresh",
@@ -2485,7 +2485,7 @@
         "price": 9.99,
         "unitPrice": 4.4,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:02.528Z",
+        "checkedAt": "2026-12-01T23:23:29.014Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/fruits-apples-granny-smith-5-lbs",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000000015554p.jpg?v=1790957247"
       },
@@ -2501,9 +2501,9 @@
         "name": "LAPACO - GUEST TOWEL NAPKIN 1/6 FOLD 40 EA",
         "brand": "LAPACO",
         "packageSize": "40 EA",
-        "price": 6.99,
+        "price": 7.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:02.797Z",
+        "checkedAt": "2026-12-01T23:23:29.231Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/lapaco-guest-towel-napkin-1-6-fold-40-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006166655001p.jpg?v=1790958218"
       },
@@ -2569,7 +2569,7 @@
         "price": 6.99,
         "unitPrice": 6.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:03.042Z",
+        "checkedAt": "2026-12-01T23:23:29.443Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/harvest-raw-sunflower-seeds-1kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0043655101413p.jpg?v=1790958859"
       },
@@ -2631,9 +2631,9 @@
         "name": "FRUITS - HONEYDEW MELON 1EA",
         "brand": "FRUITS",
         "packageSize": "1EA",
-        "price": 7.99,
+        "price": 6.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:03.287Z",
+        "checkedAt": "2026-12-01T23:23:29.658Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/fruits-honeydew-1ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0009884304329p.jpg?v=1790958743"
       },
@@ -2676,7 +2676,7 @@
         "price": 21.49,
         "unitPrice": 7.16,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:03.536Z",
+        "checkedAt": "2026-12-01T23:23:29.886Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/italia-pomace-oil-3lt",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0085111901165p.jpg?v=1790959684"
       },
@@ -2696,7 +2696,7 @@
         "price": 6.49,
         "unitPrice": 5.72,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:03.785Z",
+        "checkedAt": "2026-12-01T23:23:30.124Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-peppers-jalapeno-repack-2-5-lbs",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0022655400000p.jpg?v=1790958815"
       },
@@ -2742,7 +2742,7 @@
         "packageSize": "8 EA",
         "price": 2.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:04.059Z",
+        "checkedAt": "2026-12-01T23:23:30.351Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/fruits-limes-repack-12-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000011132014p_3ce4be88-2002-4dc3-a07e-a864b440209c.jpg?v=1790957386"
       },
@@ -2790,10 +2790,10 @@
         "brand": "KRAFT",
         "packageSize": "400G",
         "parsedMassKg": 0.4,
-        "price": 2.49,
-        "unitPrice": 6.23,
+        "price": 2.39,
+        "unitPrice": 5.98,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:04.365Z",
+        "checkedAt": "2026-12-01T23:23:30.577Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/kraft-jet-puffed-original-marshmallows-400g",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0060069906091p.jpg?v=1790958874"
       },
@@ -2929,7 +2929,7 @@
         "packageSize": "1 EA",
         "price": 2.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:04.653Z",
+        "checkedAt": "2026-12-01T23:23:30.800Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/link-measuring-cup-1-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0007675320340p.jpg?v=1790958682"
       },
@@ -3066,7 +3066,7 @@
         "parsedMassKg": 0.005,
         "price": 5.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:04.916Z",
+        "checkedAt": "2026-12-01T23:23:31.024Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/safe-t-wear-black-nitrile-gloves-large-5ml-100ct"
       },
       "notes": "Live MVR SKU price refresh",
@@ -3318,7 +3318,7 @@
         "packageSize": "3 EA",
         "price": 3.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:06.160Z",
+        "checkedAt": "2026-12-01T23:23:32.126Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-parsley-curly-repack-3-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000001114902p.jpg?v=1790957349"
       },
@@ -3379,7 +3379,7 @@
         "price": 26.99,
         "unitPrice": 2.98,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:06.442Z",
+        "checkedAt": "2026-12-01T23:23:32.345Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/italpasta-penne-rigate-20lb",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0100068062022c.jpg?v=1790959755"
       },
@@ -3520,7 +3520,7 @@
         "price": 31.99,
         "unitPrice": 8,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:06.705Z",
+        "checkedAt": "2026-12-01T23:23:32.556Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/aurora-eggplant-in-oil-hot-4lt",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006165900714p.jpg?v=1790958199"
       },
@@ -3540,7 +3540,7 @@
         "price": 3.29,
         "unitPrice": 5.14,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:06.951Z",
+        "checkedAt": "2026-12-01T23:23:37.360Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/casa-mendosa-tortillas-original-large-640gr",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006340017010p.jpg?v=1790958333"
       },
@@ -3647,7 +3647,7 @@
         "packageSize": "54X108 EA",
         "price": 0.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:07.235Z",
+        "checkedAt": "2026-12-01T23:23:37.587Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/unique-lime-green-rect-plastic-tablecover-54x108-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0001117905098p.jpg?v=1790957512"
       },
@@ -3751,7 +3751,7 @@
         "brand": "TITAN",
         "price": 24.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:07.525Z",
+        "checkedAt": "2026-12-01T23:23:37.810Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/titan-plastic-food-wrap-17x2500-in",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0005921232313p.jpg?v=1790958002"
       },
@@ -3831,7 +3831,7 @@
         "packageSize": "1 EA",
         "price": 5.99,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:07.787Z",
+        "checkedAt": "2026-12-01T23:23:38.260Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/fruits-pomegranate-red-1-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0001310000243p.jpg?v=1790957540"
       },
@@ -3895,10 +3895,10 @@
         "brand": "VEGETABLES",
         "packageSize": "25 LBS",
         "parsedMassKg": 11.33980925,
-        "price": 20.99,
-        "unitPrice": 1.85,
+        "price": 19.99,
+        "unitPrice": 1.76,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:10.320Z",
+        "checkedAt": "2026-12-01T23:23:39.145Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-onions-red-25-lbs",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0003338345098c.jpg?v=1790957634"
       },
@@ -3949,7 +3949,7 @@
         "price": 1.99,
         "unitPrice": 4.39,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:12.144Z",
+        "checkedAt": "2026-12-01T23:23:39.375Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-radishes-red-1-lb",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0003338367002p.jpg?v=1790957637"
       },
@@ -3984,7 +3984,7 @@
         "price": 7.99,
         "unitPrice": 8.81,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:12.436Z",
+        "checkedAt": "2026-12-01T23:23:39.578Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/fruits-grapes-red-bag",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/7754790000094p.jpg?v=1790960694"
       },
@@ -4033,7 +4033,7 @@
         "price": 6.29,
         "unitPrice": 3.18,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:12.690Z",
+        "checkedAt": "2026-12-01T23:23:39.802Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/san-pellegrino-aranciata-cans-6x330ml-1",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0005500020145p.jpg?v=1790957763"
       },
@@ -4082,7 +4082,7 @@
         "price": 18.99,
         "unitPrice": 9.49,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:12.931Z",
+        "checkedAt": "2026-12-01T23:23:40.027Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/chef-nutri-cheddar-shredded-topping-2kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0062823537614p.jpg?v=1790959033"
       },
@@ -4220,10 +4220,10 @@
         "brand": "RACOLLI",
         "packageSize": "4x2.27KG",
         "parsedMassKg": 9.08,
-        "price": 118.99,
-        "unitPrice": 13.1,
+        "price": 115.99,
+        "unitPrice": 12.77,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:13.182Z",
+        "checkedAt": "2026-12-01T23:23:40.242Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/racolli-shredded-mozzarella-20-4x2-27kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/1006609635042p.jpg?v=1790960096"
       },
@@ -4362,7 +4362,7 @@
         "packageSize": "1EA",
         "price": 1.69,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:13.472Z",
+        "checkedAt": "2026-12-01T23:23:40.457Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/link-mesh-sink-strainer-1ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0007675324971p_ed39f772-4012-4943-8f93-bf88e2c2dfdd.jpg?v=1759759479"
       },
@@ -4479,7 +4479,7 @@
         "price": 3.99,
         "unitPrice": 8.79,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:13.720Z",
+        "checkedAt": "2026-12-01T23:23:40.678Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-mushrooms-sliced-454-g",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0003338345075p.jpg?v=1790957634"
       },
@@ -4515,7 +4515,7 @@
         "price": 40.49,
         "unitPrice": 4.05,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:13.973Z",
+        "checkedAt": "2026-12-01T23:23:40.890Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/elegant-sour-cream-10kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0062784301557p.jpg?v=1790958986"
       },
@@ -4672,7 +4672,7 @@
         "price": 75.89,
         "unitPrice": 5.42,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:14.230Z",
+        "checkedAt": "2026-12-01T23:23:41.112Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/lynch-strawberry-jam-14kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006280212632p.jpg?v=1790958268"
       },
@@ -4788,7 +4788,7 @@
         "brand": "UNIQUE",
         "price": 1.09,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:14.477Z",
+        "checkedAt": "2026-12-01T23:23:41.338Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/unique-gold-round-tablecover-84in-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0001117950035p.jpg?v=1790957520"
       },
@@ -4901,7 +4901,7 @@
         "brand": "TODAYS KITCHEN",
         "price": 0.79,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:15.407Z",
+        "checkedAt": "2026-12-01T23:23:42.540Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/todays-kitchen-7in-mini-tongs-ea",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0077935000912p.jpg?v=1790959429"
       },
@@ -5023,7 +5023,7 @@
         "price": 18.49,
         "unitPrice": 6.51,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:15.643Z",
+        "checkedAt": "2026-12-01T23:23:42.759Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/tropic-isle-coconut-cream-2-84lt",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000000063870p.jpg?v=1790957308"
       },
@@ -5059,7 +5059,7 @@
         "price": 2.29,
         "unitPrice": 7.05,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:15.909Z",
+        "checkedAt": "2026-12-01T23:23:42.992Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/tropicana-apple-juice-325ml",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0004850000031p.jpg?v=1790957740"
       },
@@ -5095,7 +5095,7 @@
         "price": 10.69,
         "unitPrice": 5.35,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:16.157Z",
+        "checkedAt": "2026-12-01T23:23:43.215Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/unico-pizza-style-olives-2lt",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006780000573p.jpg?v=1790958501"
       },
@@ -5143,10 +5143,10 @@
         "brand": "CHAPMANS",
         "packageSize": "11.4LT",
         "parsedMassKg": 11.4,
-        "price": 27.99,
-        "unitPrice": 2.46,
+        "price": 29.99,
+        "unitPrice": 2.63,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:16.402Z",
+        "checkedAt": "2026-12-01T23:23:43.437Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/chapmans-ice-cream-vanilla-11-4lt",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0006294201001p.jpg?v=1790958308"
       },
@@ -5241,7 +5241,7 @@
         "price": 29.99,
         "unitPrice": 6,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:16.643Z",
+        "checkedAt": "2026-12-01T23:23:43.668Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/esma-white-quinoa-5kg",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0062825105056p.jpg?v=1790959043"
       },
@@ -5380,7 +5380,7 @@
         "price": 3.99,
         "unitPrice": 3.52,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:16.896Z",
+        "checkedAt": "2026-12-01T23:23:43.891Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-peppers-yellow-repack-2-5-lbs",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0000001365203p.jpg?v=1790957356"
       },
@@ -5414,7 +5414,7 @@
         "price": 30.99,
         "unitPrice": 1.37,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:17.170Z",
+        "checkedAt": "2026-12-01T23:23:44.143Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-onions-cooking-50-lbs-1"
       },
       "notes": "Live MVR SKU price refresh",
@@ -5433,7 +5433,7 @@
         "price": 4.99,
         "unitPrice": 1.1,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:17.420Z",
+        "checkedAt": "2026-12-01T23:23:44.356Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/vegetables-potatoes-yukon-gold-10-lbs-2"
       },
       "notes": "Live MVR SKU price refresh",
@@ -5466,7 +5466,7 @@
         "packageSize": "50PK",
         "price": 2.19,
         "confidence": "exact",
-        "checkedAt": "2026-11-30T16:28:05.881Z",
+        "checkedAt": "2026-12-01T23:23:31.911Z",
         "sourceUrl": "https://plus.mvrwholesale.com/products/maher-no-hole-clear-dome-lids-for-cup-98mm-20pk",
         "image": "https://cdn.shopify.com/s/files/1/0531/2872/4650/files/0062760300765p.jpg?v=1790958961"
       },
@@ -5542,7 +5542,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T16:28:17.662Z",
+  "updatedAt": "2026-12-01T23:23:44.574Z",
   "matched": 89,
   "itemCount": 125
 }
