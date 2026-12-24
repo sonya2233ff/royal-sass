@@ -1,114 +1,94 @@
-# Painting ad variants for Kestar Property Services.
-# The generator picks one title, one description, one offer, and one location.
+# Painting is offered as part of cosmetic renovations: https://kestar.ca/cosmetic-renovations/
 
 titles:
-  - "Professional Painter | Vaughan & GTA | Free Estimate"
-  - "Interior Painting | Expert Service | Best Price"
-  - "House Painter | Vaughan | Quality Work Guaranteed"
-  - "Affordable Painting | GTA | Free Quote"
-  - "Interior & Exterior Painting | [LOCATION] | Kestar"
-  - "Cabinet Refinishing & Wall Painting | Vaughan"
-  - "Clean, On-Time Painters Serving [LOCATION]"
-  - "Residential Painting Crew | Free Estimate in Vaughan"
-  - "Ceiling, Trim & Room Painting | GTA"
-  - "Licensed Painters | Vaughan, Woodbridge, Maple"
-  - "Fresh Paint for Homes & Condos | [LOCATION]"
-  - "Kestar Painting | Drywall Repair Included | Free Quote"
+  - "Interior Painting | Unit Turnovers | Vaughan & GTA"
+  - "Paint, Patch & Repair | [LOCATION] | Kestar"
+  - "Move-In Ready Paint | Landlords & Realtors"
+  - "Neutral Wall Paint | Trim Touch-Ups | Fixed Price"
+  - "Cosmetic Renovation Painting | [BUSINESS]"
+  - "Freshly Painted Rooms | Vaughan | Free Quote"
+  - "Pre-Listing Paint & Repairs | GTA"
+  - "Tenant Turnover Painting | One Team, One Price"
+  - "Walls, Trim & Door Touch-Ups | [LOCATION]"
+  - "Paint After Drywall | Ready for Photo Day"
+  - "Rental Refresh Painting | WSIB Covered"
+  - "Interior Paint | [PHONE] | kestar.ca"
 
 descriptions:
   - |-
-    KESTAR PROPERTY SERVICES — PROFESSIONAL PAINTING
+    [BUSINESS] paints walls and touches up trim and doors as part of cosmetic renovations
+    and unit turnovers. Neutral standard colours, scoped to the unit.
 
-    Serving Vaughan, Woodbridge, Maple, Richmond Hill,
-    Thornhill and all GTA.
-
-    Services:
-    - Interior & exterior painting
-    - Kitchen cabinets refinishing
-    - Bathroom & ceiling painting
-    - Drywall repair & taping
-
-    Why Kestar:
-    - Free estimate
-    - Licensed & insured
-    - On time, on budget
-    - Clean work
-
-    Call: [PHONE]
-    Web: kestar.ca
+    Serving [LOCATION]. Fixed price in writing. Call [PHONE] or [QUOTE]
   - |-
-    Need a reliable painter in [LOCATION]?
-    [BUSINESS] paints interiors, exteriors, trim, and ceilings with tidy prep and a clear quote.
+    Landlords: tenant out, unit ready for the next one.
+    Paint, patching, small repairs and a deep clean, one price.
 
-    We cover condos, houses, and small commercial units across Vaughan and the GTA.
-    Free estimate. Call [PHONE] or visit [WEBSITE].
+    [PHONE] | [EMAIL]
   - |-
-    Fresh walls without the mess.
-    Our painting crew protects floors, repairs minor drywall damage, and leaves the space ready to use.
+    Realtors: touch-ups scoped to what the listing needs, done before photo day.
+    Send photos or book a quick look.
 
-    Book a free walkthrough in [LOCATION].
-    [BUSINESS] | [PHONE]
+    [BUSINESS] | [LOCATION] | [QUOTE]
   - |-
-    Interior painting for kitchens, bedrooms, hallways, and basements.
-    We match colours, cut clean lines, and finish on the agreed schedule.
+    Painting is available with our drywall and cosmetic renovation jobs.
+    We finish the board, then paint the rooms that need it.
 
-    Serving Vaughan, Thornhill, Richmond Hill, and nearby GTA neighbourhoods.
-    Call [PHONE].
+    Call [PHONE] | [WEBSITE]
   - |-
-    Exterior painting and touch-ups for siding, trim, doors, and fences.
-    Weather-ready coatings and careful surface prep.
+    Freshly painted rooms from our own turnovers.
+    Walls, plus trim and door touch-ups, in a practical rental colour.
 
-    [BUSINESS] — [LOCATION]
-    Free quote: [PHONE]
+    Serving Vaughan and the GTA. [PHONE]
   - |-
-    Cabinet refinishing that updates a kitchen without a full remodel.
-    Degrease, sand, prime, and spray or brush a durable finish.
+    Send the address, unit size, photos and your deadline.
+    Vacancy window, photo day or move-in date — we plan the work around it.
 
-    Ask about current availability in [LOCATION].
-    [PHONE] | [WEBSITE]
+    [QUOTE] | [PHONE]
   - |-
-    Ceiling stains, scuffs, and uneven colour? We prime problem areas and paint a uniform finish.
-    Bathrooms, laundry rooms, and hallways included.
-
-    [BUSINESS] serves [LOCATION] and the GTA.
-    [PHONE]
-  - |-
-    Condo and townhouse painting with building-friendly hours and floor protection.
-    We work room by room so you can stay in the home.
-
-    Free estimate in [LOCATION]: [PHONE]
-  - |-
-    Move-in and move-out painting for landlords and homeowners.
-    Fast turnaround, neutral palettes, and photo-ready walls.
+    Holes, dents and small drywall repairs patched before paint.
+    The exact scope is written into the quote.
 
     [BUSINESS] | [LOCATION] | [PHONE]
   - |-
-    Accent walls, trim, doors, and full-room colour changes.
-    We help you pick a practical finish for high-traffic areas.
+    Cosmetic work only: nothing structural and nothing that needs a permit.
+    Paint and repairs for houses, condos and rental units.
 
-    Call [PHONE] for a free estimate in [LOCATION].
+    WSIB covered. [PHONE]
   - |-
-    Painting plus minor drywall patching in one visit.
-    Nail pops, small holes, and tape blisters repaired before primer.
+    One team for paint, repairs, fixtures and a move-in-ready clean.
+    No chasing a painter, a handyman and a cleaner separately.
 
-    [BUSINESS] — Vaughan & GTA
-    [PHONE] | kestar.ca
+    [PHONE] | [EMAIL]
   - |-
-    Quality residential painting with a written scope and tidy job site.
-    Licensed, insured, and scheduled around your calendar.
+    Older units may need more than a colour change.
+    We price only what the unit needs after we see photos or walk through.
 
-    Serving [LOCATION]. Call [PHONE] or visit [WEBSITE].
+    [LOCATION] | [QUOTE]
+  - |-
+    Interior painting for Vaughan, Toronto, Mississauga, Brampton and nearby cities.
+    One fixed price per job, in writing.
+
+    Call [PHONE] or visit [WEBSITE].
+  - |-
+    [BUSINESS] — paint as part of a finished, ready-to-show space.
+    WSIB covered, $2M liability, certificates on request.
+
+    [PHONE] | [QUOTE]
 
 offers:
-  - "Free estimate - no obligation"
-  - "First time client discount available"
-  - "Free colour consult with booked jobs"
-  - "Same-week quote for Vaughan addresses"
+  - "Fixed price in writing after we review the scope"
+  - "Turnover paint scoped to the vacancy window"
+  - "WSIB covered and $2M liability insurance"
+  - "Request a quote at kestar.ca/#quote"
 
 locations:
   - "Vaughan, ON"
   - "Woodbridge, ON"
   - "Maple, ON"
-  - "Richmond Hill, ON"
   - "Thornhill, ON"
-  - "Kleinburg, ON"
+  - "Toronto, ON"
+  - "Mississauga, ON"
+  - "Brampton, ON"
+  - "Oakville, ON"
+  - "Hamilton, ON"

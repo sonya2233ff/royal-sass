@@ -1,90 +1,93 @@
+# Tile-related copy from Kestar job photos and interior demolition / turnover pages.
+# The live site shows tile removal, bathroom strip-outs, and finished tile showers.
+
 titles:
-  - "Tile Installation | Vaughan & GTA | Free Estimate"
-  - "Bathroom & Kitchen Tile | [LOCATION] | Kestar"
-  - "Floor & Wall Tiling | Quality Work Guaranteed"
-  - "Backsplash Installation | Vaughan | Free Quote"
-  - "Shower Tile Repair | GTA | Licensed Crew"
-  - "Porcelain & Ceramic Tile | [LOCATION]"
-  - "Affordable Tiling | Woodbridge, Maple, Thornhill"
-  - "Tile Replacement | Clean Finish | Free Estimate"
-  - "Heated Floor Tile Prep | Richmond Hill & Vaughan"
-  - "Condo Tile Work | On Time | [BUSINESS]"
-  - "Kitchen Backsplash | [LOCATION] | Call Today"
-  - "Professional Tiler | [BUSINESS] | GTA"
+  - "Tile Floor Removal | Kitchen & Bath | Vaughan"
+  - "Bathroom Strip-Out | Tile, Tub & Fixtures | GTA"
+  - "Kitchen Tile to the Subfloor | [LOCATION]"
+  - "Slate Tile Shower | Finished Bath | Kestar"
+  - "Tile Removal Before Renovation | Fixed Price"
+  - "Bathroom Demo & Refresh | [BUSINESS]"
+  - "Backsplash & Bath Repairs | Turnover Scope"
+  - "Flooring Out, Room Ready | [LOCATION]"
+  - "Interior Tile Tear-Out | WSIB Covered"
+  - "Kitchen & Bath Interiors | Vaughan & GTA"
+  - "Tile, Flooring & Subfloor Prep | Free Quote"
+  - "Bath Strip-Out | [PHONE] | kestar.ca"
 
 descriptions:
   - |-
-    [BUSINESS] installs and repairs tile in kitchens, bathrooms, and entryways.
-    Serving [LOCATION] and the rest of Vaughan / GTA.
+    [BUSINESS] removes kitchen and bathroom tile, tubs and fixtures so the renovation can start.
+    Floors come out to the subfloor. Interior work only.
 
-    Free estimate: [PHONE] | [WEBSITE]
+    Serving [LOCATION]. Fixed price in writing. Call [PHONE] or [QUOTE]
   - |-
-    Shower and tub surrounds tiled with attention to waterproofing details and clean grout lines.
-    We walk the site and confirm layout before starting.
+    Kitchen tile floor broken out, air scrubber on site, room left ready for the next trade.
+    Photos from our own jobs are on kestar.ca.
 
-    Call [PHONE] | [LOCATION]
+    [PHONE] | [WEBSITE]
   - |-
-    Kitchen backsplash: subway, stacked, or large-format tile cut around outlets and cabinets.
-    Dust control and a wiped-down counter at the end of the day.
-
-    [BUSINESS] | [PHONE]
-  - |-
-    Floor tile for mudrooms, bathrooms, and basements.
-    Level substrate, proper thinset, and even joints.
-
-    Free quote in [LOCATION]: [PHONE]
-  - |-
-    Cracked or hollow tiles replaced to match the existing field where material is available.
-    Grout refresh available as part of the repair.
-
-    Serving Vaughan, Woodbridge, and Maple.
-    [PHONE]
-  - |-
-    Condo tiling with elevator-friendly scheduling and hallway protection.
-    Ideal for bathroom updates and kitchen refreshes.
+    Bathroom stripped to the studs: tile, fixtures and damaged board out cleanly.
+    Selective demolition if only part of the room should go.
 
     [BUSINESS] | [LOCATION] | [PHONE]
   - |-
-    Large-format porcelain laid with leveling clips and a flat finish.
-    We confirm substrate condition before quoting.
+    Finished bathrooms from our jobs include slate tile shower walls and mosaic bases.
+    Ask what the current unit needs before we quote.
 
-    Call [PHONE] | kestar.ca
+    [QUOTE] | [PHONE]
   - |-
-    Laundry rooms, powder rooms, and fireplace surrounds.
-    Practical tile that stands up to daily use.
+    Turnover repairs can include re-caulked tubs, sinks and backsplashes,
+    plus paint and a deep clean.
 
-    [BUSINESS] serves [LOCATION] and nearby GTA cities.
+    [BUSINESS] serves [LOCATION]. [PHONE]
   - |-
-    Demo of failed tile, substrate repair, then new installation.
-    One crew from tear-out to grout.
+    Send photos of the tile, the room and what should stay.
+    We price the tear-out or refresh as one fixed job, in writing.
 
-    Free estimate: [PHONE]
+    [EMAIL] | [PHONE]
   - |-
-    Landlord and investor tile repairs between tenants.
-    Fast, durable, and easy to clean.
+    Flooring repair or replacement in a room is available as a turnover add-on.
+    Debris removal can be part of the quote.
 
     [LOCATION] | [PHONE]
   - |-
-    Heated-floor projects: we coordinate tile layout after the heating mat is in place.
-    Ask during the estimate if this applies to your bathroom.
+    Contractors: we take kitchens and baths back to the structure,
+    then you start the new finish package.
+
+    WSIB covered, $2M liability. [PHONE]
+  - |-
+    No structural work. Permits stay with the owner or general contractor.
+    Tell us the permit status when you ask for a quote.
+
+    [QUOTE]
+  - |-
+    Vaughan, Toronto, Mississauga and nearby GTA cities.
+    Interior demolition and cosmetic refresh from one team.
+
+    Call [PHONE] | [WEBSITE]
+  - |-
+    After tile comes out we can drywall, patch and prepare the room for the next finish.
+    One schedule, one fixed price.
 
     [BUSINESS] | [PHONE]
   - |-
-    Licensed and insured tile work with a written scope.
-    Free estimate, no obligation.
+    [BUSINESS] — kitchen and bath interiors, from strip-out to a ready space.
+    Request a quote with the address, photos and your dates.
 
-    Call [PHONE] or visit [WEBSITE].
+    [PHONE] | [QUOTE]
 
 offers:
-  - "Free estimate - no obligation"
-  - "First time client discount available"
-  - "Layout confirmed before installation"
-  - "Grout sealing quote available on request"
+  - "Fixed price in writing after we review the scope"
+  - "Debris removal can be included in the quote"
+  - "WSIB covered and $2M liability insurance"
+  - "Request a quote at kestar.ca/#quote"
 
 locations:
   - "Vaughan, ON"
   - "Woodbridge, ON"
   - "Maple, ON"
-  - "Richmond Hill, ON"
-  - "Thornhill, ON"
-  - "Kleinburg, ON"
+  - "Toronto, ON"
+  - "Mississauga, ON"
+  - "Brampton, ON"
+  - "Hamilton, ON"

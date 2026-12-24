@@ -1,10 +1,13 @@
 # Local configuration for Kestar Property Services ad helper.
+# Contact details and service area come from https://kestar.ca
 # All values stay on this machine. No API keys are required.
 
 business:
   name: "Kestar Property Services"
-  phone: "+1[PHONE]"
+  phone: "647-770-4820"
+  email: "kestarpropertyservices@gmail.com"
   website: "https://kestar.ca"
+  quote_url: "https://kestar.ca/#quote"
   locations:
     - "Vaughan, ON"
     - "Woodbridge, ON"
@@ -12,6 +15,13 @@ business:
     - "Richmond Hill, ON"
     - "Thornhill, ON"
     - "Kleinburg, ON"
+    - "Toronto, ON"
+    - "Mississauga, ON"
+    - "Brampton, ON"
+    - "Oakville, ON"
+    - "Burlington, ON"
+    - "Milton, ON"
+    - "Hamilton, ON"
   categories:
     - renovation
     - demolition

@@ -1,90 +1,94 @@
+# General Kestar copy based on https://kestar.ca and https://kestar.ca/#quote
+
 titles:
-  - "Kestar Property Services | Vaughan & GTA | Free Estimate"
-  - "Renovation, Drywall, Paint & Tile | [LOCATION]"
-  - "Local Repair Crew | Licensed & Insured | GTA"
-  - "Property Maintenance & Finishing | Vaughan"
-  - "Home Repairs | Woodbridge, Maple, Thornhill"
-  - "Interior Services | Free Quote | [LOCATION]"
-  - "Demo, Board, Paint, Tile | One Local Company"
-  - "Condo & House Repairs | Richmond Hill to Kleinburg"
-  - "Reliable Trades Help | [BUSINESS] | Call Today"
-  - "Vaughan Contractor | Clean Work | On Schedule"
-  - "Plaster, Patch & Paint | GTA | Free Estimate"
-  - "Property Services | [LOCATION] | kestar.ca"
+  - "Kestar Property Services | Demolition, Drywall, Renovation"
+  - "One Team. One Fixed Price. | Vaughan & GTA"
+  - "Interior Demo to Finished Space | [LOCATION]"
+  - "WSIB Covered | $2M Insured | Free Quote"
+  - "Contractor Support | Demo & Drywall | GTA"
+  - "Landlord Turnovers | Paint, Repairs, Clean"
+  - "Vaughan Interior Crew | [BUSINESS]"
+  - "Request a Quote | [PHONE] | kestar.ca"
+  - "Handyman, Junk Removal & Cleaning | GTA"
+  - "Masonry Repair & Interior Work | [LOCATION]"
+  - "West of Toronto & Beyond | Kestar"
+  - "Send Your Scope | Fixed Price in Writing"
 
 descriptions:
   - |-
-    [BUSINESS] provides renovation, demolition, drywall, painting, tiling, and plaster repair
-    in [LOCATION] and across the GTA.
+    [BUSINESS] takes your interior job from demolition to a finished space.
+    One call, one fixed price, work done by the people you speak to.
 
-    Free estimate: [PHONE] | [WEBSITE]
+    Call [PHONE], email [EMAIL], or request a quote: [QUOTE]
   - |-
-    One local company for the jobs that get a home rent-ready or sale-ready.
-    Tear-out, board, tape, paint, and tile as needed.
+    Services: interior demolition, drywall, masonry repair, cosmetic renovations,
+    handyman, junk removal and yard cleanup, post-construction cleaning,
+    and licensed electrical and plumbing trades.
 
-    Serving Vaughan, Woodbridge, Maple, Richmond Hill, Thornhill, and Kleinburg.
-    [PHONE]
+    Serving [LOCATION] and the GTA.
   - |-
-    Plaster and drywall patching, then paint so the repair blends in.
-    Small jobs and multi-room refreshes both welcome.
-
-    Call [PHONE] | [LOCATION]
-  - |-
-    Condo repairs with building rules in mind: protection, hours, and debris control.
-    Clear quote before work starts.
+    Built for general contractors, landlords, realtors and homeowners.
+    We work to your scope, your schedule and your site rules.
 
     [BUSINESS] | [PHONE]
   - |-
-    Landlord turns in Vaughan: punch list, paint, drywall, and tile fixes between tenants.
-    Photo notes available on request.
+    WSIB covered and $2M liability insurance. Certificates on request.
+    Interior work only: no structural work and no full-building demolition.
 
-    [PHONE] | [LOCATION]
+    [WEBSITE]
   - |-
-    Licensed and insured crew. We show up when scheduled and keep the site tidy.
-    Ask for a free estimate this week.
+    Send the address, a list or photos, and your dates.
+    We review the scope and send one price for the job, in writing.
 
-    [WEBSITE] | [PHONE]
+    [QUOTE] | [PHONE]
   - |-
-    Water-damage interiors: remove failed finishes, repair board, and refinish.
-    We start after the area is dry and safe to close.
+    We work across Vaughan, Toronto, Mississauga, Brampton, Oakville,
+    Burlington, Milton, Hamilton and nearby areas.
 
-    Serving [LOCATION]. Call [PHONE].
+    Ask if your site is covered. [PHONE]
   - |-
-    Kitchen and bath updates without a full custom remodel.
-    Practical finishes, durable materials, and a realistic timeline.
+    Debris removal can be part of the quote.
+    Tell us when you send the scope.
 
     [BUSINESS] | [LOCATION] | [PHONE]
   - |-
-    Need a reliable crew for a punch list before closing or move-in?
-    We handle the visible repairs that buyers and tenants notice first.
+    Landlords: tenant out, unit ready. Paint, repairs, fixtures and a deep clean.
+    Realtors: only what the listing needs, before photo day.
 
-    Free quote: [PHONE]
+    [PHONE] | [EMAIL]
   - |-
-    Exterior and interior touch-ups for houses and townhomes.
-    Paint, caulk, minor carpentry coordination, and finish repairs.
+    Photos on our site are from our own jobs: strip-outs, drywall, paint and finished rooms.
+    See the work, then send your scope.
 
-    [BUSINESS] — GTA | [PHONE]
+    [WEBSITE] | [QUOTE]
   - |-
-    Tell us the address, the rooms, and what “done” looks like.
-    We will visit, measure, and send a written estimate.
+    Electrical and plumbing only through licensed trades, which we arrange.
+    We never do gas work.
 
-    [LOCATION] | [PHONE] | kestar.ca
+    [BUSINESS] | [PHONE]
   - |-
-    [BUSINESS] is based around Vaughan service calls.
-    Renovation help, clean work, and a free estimate with no obligation.
+    Three steps: send your scope, get a fixed price, we do the work.
+    Then the space is handed back ready.
 
-    Call [PHONE] or visit [WEBSITE].
+    [LOCATION] | [PHONE]
+  - |-
+    [BUSINESS] — demolition, drywall and renovation support in the GTA.
+    Call [PHONE] or visit [QUOTE].
 
 offers:
-  - "Free estimate - no obligation"
-  - "First time client discount available"
-  - "Written scope before work starts"
-  - "Same-week site visit in Vaughan when available"
+  - "Fixed price in writing after we review the scope"
+  - "WSIB covered and $2M liability insurance"
+  - "Certificates available on request"
+  - "Request a quote at kestar.ca/#quote"
 
 locations:
   - "Vaughan, ON"
   - "Woodbridge, ON"
   - "Maple, ON"
-  - "Richmond Hill, ON"
-  - "Thornhill, ON"
-  - "Kleinburg, ON"
+  - "Toronto, ON"
+  - "Mississauga, ON"
+  - "Brampton, ON"
+  - "Oakville, ON"
+  - "Burlington, ON"
+  - "Milton, ON"
+  - "Hamilton, ON"

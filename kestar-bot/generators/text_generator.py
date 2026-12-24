@@ -135,10 +135,11 @@ class TextGenerator:
     def load_images(self, category: str) -> list[str]:
         """Return local photo paths for a category folder, if any exist."""
         category = self._normalize_category(category)
-        folders = [
-            self.images_dir / category,
-            self.images_dir / "general",
-        ]
+        category_folder = self.images_dir / category
+        # Prefer category photos. Fall back to general only when that folder is empty.
+        folders = [category_folder]
+        if not self._folder_has_images(category_folder):
+            folders.append(self.images_dir / "general")
         found: list[str] = []
         seen: set[str] = set()
         for folder in folders:
@@ -160,23 +161,39 @@ class TextGenerator:
                 found.append(str(path))
         return found
 
+    def _folder_has_images(self, folder: Path) -> bool:
+        """Return True when a folder contains at least one supported image."""
+        if not folder.is_dir():
+            return False
+        try:
+            return any(
+                path.is_file() and path.suffix.lower() in IMAGE_EXTENSIONS
+                for path in folder.iterdir()
+            )
+        except OSError as exc:
+            raise TextGeneratorError(f"Cannot read images folder {folder}: {exc}") from exc
+
     def _compose_description(self, body: str, offer: str, location: str) -> str:
         """Join description, location, offer, and contact lines."""
         filled = self._fill_placeholders(body, location)
         parts = [filled.rstrip(), "", f"Location: {location}", f"Offer: {offer}"]
         phone = str(self.business.get("phone") or "").strip()
+        email = str(self.business.get("email") or "").strip()
         website = str(self.business.get("website") or "").strip()
+        quote_url = str(self.business.get("quote_url") or "").strip()
         name = str(self.business.get("name") or "").strip()
-        contact_bits = [bit for bit in (name, phone, website) if bit]
+        contact_bits = [bit for bit in (name, phone, email, website, quote_url) if bit]
         if contact_bits:
             parts.extend(["", "Contact: " + " | ".join(contact_bits)])
         return "\n".join(parts)
 
     def _fill_placeholders(self, text: str, location: str) -> str:
-        """Replace [PHONE], [WEBSITE], [LOCATION], and [BUSINESS] tokens."""
+        """Replace [PHONE], [EMAIL], [WEBSITE], [QUOTE], [LOCATION], and [BUSINESS] tokens."""
         replacements = {
             "[PHONE]": str(self.business.get("phone") or "[PHONE]"),
+            "[EMAIL]": str(self.business.get("email") or "[EMAIL]"),
             "[WEBSITE]": str(self.business.get("website") or "[WEBSITE]"),
+            "[QUOTE]": str(self.business.get("quote_url") or self.business.get("website") or "[QUOTE]"),
             "[LOCATION]": location,
             "[BUSINESS]": str(self.business.get("name") or "Kestar Property Services"),
         }
