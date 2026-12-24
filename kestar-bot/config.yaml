@@ -1,0 +1,27 @@
+# Local configuration for Kestar Property Services ad helper.
+# All values stay on this machine. No API keys are required.
+
+business:
+  name: "Kestar Property Services"
+  phone: "+1[PHONE]"
+  website: "https://kestar.ca"
+  locations:
+    - "Vaughan, ON"
+    - "Woodbridge, ON"
+    - "Maple, ON"
+    - "Richmond Hill, ON"
+    - "Thornhill, ON"
+    - "Kleinburg, ON"
+  categories:
+    - renovation
+    - demolition
+    - drywall
+    - painting
+    - tiling
+
+settings:
+  # Accepts both compact keys from the brief and snake_case aliases.
+  databasepath: "kestar.db"
+  imagespath: "./images"
+  default_platform: "manual"
+  default_location: "Vaughan, ON"
