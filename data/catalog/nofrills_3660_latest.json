@@ -1,6 +1,6 @@
 {
   "storeId": "3660",
-  "checkedAt": "2026-12-31T12:50:23.803Z",
+  "checkedAt": "2027-01-01T13:20:43.271Z",
   "items": [
     {
       "id": "simply_egg_whites",
@@ -14,7 +14,7 @@
         "parsedMassKg": 0.5,
         "price": 5.49,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:44.219Z",
+        "checkedAt": "2027-01-01T13:20:05.792Z",
         "sourceUrl": "https://www.nofrills.ca/en/naturegg-simply-egg-whites/p/20820355001_EA",
         "image": "https://digital.loblaws.ca/PCX/20820355001_EA/en/1/6565100249_en_front_centre_marketing_GS1_Ecommerce_1200.png"
       },
@@ -29,11 +29,13 @@
         "productId": "21037796_EA",
         "name": "Earth's Own Gluten-Free Original Oat Milk Alternative",
         "brand": "Earth's Own",
-        "packageSize": "1.75 l, $0.27/100ml",
+        "packageSize": "1.75 l, $0.20/100ml",
         "parsedMassKg": 1.75,
-        "price": 4.79,
+        "price": 3.5,
+        "wasPrice": 4,
+        "onSale": true,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:47.276Z",
+        "checkedAt": "2027-01-01T13:20:08.840Z",
         "sourceUrl": "https://www.nofrills.ca/en/gluten-free-original-oat-milk-alternative/p/21037796_EA",
         "image": "https://digital.loblaws.ca/PCX/21037796_EA/en/1/21037796_en_1_1200.png"
       },
@@ -47,10 +49,10 @@
       "offer": {
         "productId": "20160992001_EA",
         "name": "Pineapple",
-        "packageSize": "1 ea, $2.49/1ea",
-        "price": 2.49,
+        "packageSize": "1 ea, $4.99/1ea",
+        "price": 4.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:48.262Z",
+        "checkedAt": "2027-01-01T13:20:09.729Z",
         "sourceUrl": "https://www.nofrills.ca/en/pineapple/p/20160992001_EA",
         "image": "https://digital.loblaws.ca/PCX/20160992001_EA/en/1/20160992001_en_front_1200.png"
       },
@@ -67,7 +69,7 @@
         "packageSize": "$1.52/1kg $0.69/1lb",
         "price": 1.75,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:50.027Z",
+        "checkedAt": "2027-01-01T13:20:10.656Z",
         "sourceUrl": "https://www.nofrills.ca/en/bananas-bunch/p/20175355001_KG",
         "image": "https://digital.loblaws.ca/PCX/20175355001_KG/en/1/20175355001_enfr_front_v1_1200.png"
       },
@@ -84,7 +86,7 @@
         "packageSize": "1 ea, $1.79/1ea",
         "price": 1.79,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:50.936Z",
+        "checkedAt": "2027-01-01T13:20:11.694Z",
         "sourceUrl": "https://www.nofrills.ca/en/english-cucumber/p/20070132001_EA",
         "image": "https://digital.loblaws.ca/PCX/20070132001_EA/en/1/20070132001_en_front_v1_1200.png"
       },
@@ -117,7 +119,7 @@
         "parsedMassKg": 2,
         "price": 5.67,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:54.463Z",
+        "checkedAt": "2027-01-01T13:20:15.154Z",
         "sourceUrl": "https://www.nofrills.ca/en/kosher-homogenized-milk/p/20094120002_EA",
         "image": "https://digital.loblaws.ca/PCX/20094120002_EA/en/1/20094120002_en_front_1200.png"
       },
@@ -187,11 +189,13 @@
         "productId": "20299698001_EA",
         "name": "Earth's Own Original Almond Milk Alternative",
         "brand": "Earth's Own",
-        "packageSize": "1.89 l, $0.24/100ml",
+        "packageSize": "1.89 l, $0.19/100ml",
         "parsedMassKg": 1.89,
-        "price": 4.49,
+        "price": 3.5,
+        "wasPrice": 4,
+        "onSale": true,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:48.777Z",
+        "checkedAt": "2027-01-01T13:20:10.159Z",
         "sourceUrl": "https://www.nofrills.ca/en/original-almond-milk-alternative/p/20299698001_EA",
         "image": "https://digital.loblaws.ca/PCX/20299698001_EA/en/1/20299698001_en_1_1200.png"
       },
@@ -209,7 +213,7 @@
         "parsedMassKg": 2,
         "price": 5.67,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:54.005Z",
+        "checkedAt": "2027-01-01T13:20:14.705Z",
         "sourceUrl": "https://www.nofrills.ca/en/kosher-2-milk/p/20094120003_EA",
         "image": "https://digital.loblaws.ca/PCX/20094120003_EA/en/1/20094120003_en_front_1200.png"
       },
@@ -227,7 +231,7 @@
         "parsedMassKg": 0.907,
         "price": 8.49,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:44.736Z",
+        "checkedAt": "2027-01-01T13:20:06.245Z",
         "sourceUrl": "https://www.nofrills.ca/en/grape-tomato/p/20840038001_EA",
         "image": "https://digital.loblaws.ca/PCX/20840038001_EA/en/1/20840038001_en_front_v1_1200.png"
       },
@@ -287,7 +291,7 @@
         "packageSize": "18 ea, $0.41/1ea",
         "price": 7.29,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:23.802Z",
+        "checkedAt": "2027-01-01T13:20:43.269Z",
         "sourceUrl": "https://www.nofrills.ca/en/extra-large-eggs/p/20823663001_EA",
         "image": "https://digital.loblaws.ca/PCX/20823663001_EA/en/1/20823663001_en_front_1200.png"
       },
@@ -306,7 +310,7 @@
         "parsedMassKg": 1.36,
         "price": 6.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:45.212Z",
+        "checkedAt": "2027-01-01T13:20:06.828Z",
         "sourceUrl": "https://www.nofrills.ca/en/naturally-imperfect-lemons-3lb-bag/p/21124487001_EA",
         "image": "https://digital.loblaws.ca/PCX/21124487001_EA/en/1/21124487001_en_front_1200.png"
       },
@@ -349,7 +353,7 @@
         "packageSize": "$5.49/1kg $2.49/1lb",
         "price": 0.77,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:45.757Z",
+        "checkedAt": "2027-01-01T13:20:07.471Z",
         "sourceUrl": "https://www.nofrills.ca/en/rocha-pears/p/20129549001_KG",
         "image": "https://digital.loblaws.ca/PCX/20129549001_KG/en/1/20129549001_en_front_1200.png"
       },
@@ -398,7 +402,7 @@
         "packageSize": "$6.59/1kg $2.99/1lb",
         "price": 3.76,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:46.355Z",
+        "checkedAt": "2027-01-01T13:20:07.959Z",
         "sourceUrl": "https://www.nofrills.ca/en/purple-eggplants/p/20155709001_KG",
         "image": "https://digital.loblaws.ca/PCX/20155709001_KG/en/1/20155709001_en_front_1200.png"
       },
@@ -417,10 +421,10 @@
       "offer": {
         "productId": "20026703001_KG",
         "name": "Tomato On The Vine Red (1 Bunch)",
-        "packageSize": "$6.59/1kg $2.99/1lb",
-        "price": 4.68,
+        "packageSize": "$8.36/1kg $3.79/1lb",
+        "price": 5.94,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:46.823Z",
+        "checkedAt": "2027-01-01T13:20:08.406Z",
         "sourceUrl": "https://www.nofrills.ca/en/tomato-on-the-vine-red-1-bunch/p/20026703001_KG",
         "image": "https://digital.loblaws.ca/PCX/20026703001_KG/en/1/20026703001_en_front_1200.png"
       },
@@ -458,10 +462,10 @@
       "offer": {
         "productId": "20127708001_KG",
         "name": "Sweet Potato",
-        "packageSize": "$3.28/1kg $1.49/1lb",
-        "price": 2.07,
+        "packageSize": "$3.95/1kg $1.79/1lb",
+        "price": 2.49,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:47.733Z",
+        "checkedAt": "2027-01-01T13:20:09.287Z",
         "sourceUrl": "https://www.nofrills.ca/en/sweet-potato/p/20127708001_KG",
         "image": "https://digital.loblaws.ca/PCX/20127708001_KG/en/1/20127708001_en_front_1200.png"
       },
@@ -479,7 +483,7 @@
         "parsedMassKg": 1,
         "price": 5.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:51.409Z",
+        "checkedAt": "2027-01-01T13:20:12.171Z",
         "sourceUrl": "https://www.nofrills.ca/en/garlic-bulbs/p/21238843001_EA",
         "image": "https://digital.loblaws.ca/PCX/21238843001_EA/en/1/21238843001_en_front_1200.png"
       },
@@ -554,7 +558,7 @@
         "parsedMassKg": 0.454,
         "price": 8.29,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:54.927Z",
+        "checkedAt": "2027-01-01T13:20:15.641Z",
         "sourceUrl": "https://www.nofrills.ca/en/unsalted-butter/p/20559466_EA",
         "image": "https://digital.loblaws.ca/PCX/20559466_EA/en/1/6601390561_en_front_centre_marketing_GS1_Ecommerce_1200.png"
       },
@@ -571,7 +575,7 @@
         "packageSize": "12 ea, $0.33/1ea",
         "price": 3.93,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:55.408Z",
+        "checkedAt": "2027-01-01T13:20:16.107Z",
         "sourceUrl": "https://www.nofrills.ca/en/large-size-eggs-12-pack/p/20812144001_EA",
         "image": "https://digital.loblaws.ca/PCX/20812144001_EA/en/1/20812144001_en_front_v1_1200.png"
       },
@@ -674,7 +678,7 @@
         "parsedMassKg": 2.63,
         "price": 8.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:55.866Z",
+        "checkedAt": "2027-01-01T13:20:16.563Z",
         "sourceUrl": "https://www.nofrills.ca/en/pure-premium-orange-juice-pulp-free/p/20119756001_EA",
         "image": "https://digital.loblaws.ca/PCX/20119756001_EA/en/1/20119756001_enfr_front_v1_1200.png"
       },
@@ -696,11 +700,13 @@
         "productId": "21289947_EA",
         "name": "President's Choice Banana - Sliced",
         "brand": "President's Choice",
-        "packageSize": "600 g, $0.92/100g",
+        "packageSize": "600 g, $0.79/100g",
         "parsedMassKg": 0.6,
-        "price": 5.5,
+        "price": 4.75,
+        "wasPrice": 5.5,
+        "onSale": true,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:57.314Z",
+        "checkedAt": "2027-01-01T13:20:18.007Z",
         "sourceUrl": "https://www.nofrills.ca/en/banana-sliced/p/21289947_EA",
         "image": "https://digital.loblaws.ca/PCX/21289947_EA/en/1/21289947_en_front_1200.png"
       },
@@ -719,7 +725,7 @@
         "parsedMassKg": 2,
         "price": 14.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:57.786Z",
+        "checkedAt": "2027-01-01T13:20:18.454Z",
         "sourceUrl": "https://www.nofrills.ca/en/blueberries/p/21033164_EA",
         "image": "https://digital.loblaws.ca/PCX/21033164_EA/en/1/21033164_en_front_1200.png"
       },
@@ -804,7 +810,7 @@
         "parsedMassKg": 0.4,
         "price": 3,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:58.333Z",
+        "checkedAt": "2027-01-01T13:20:18.958Z",
         "sourceUrl": "https://www.nofrills.ca/en/frozen-sliced-strawberries/p/21545106_EA",
         "image": "https://digital.loblaws.ca/PCX/21545106_EA/en/1/21545106_en_front_v1_1200.png"
       },
@@ -863,7 +869,7 @@
         "parsedMassKg": 0.3,
         "price": 2,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:58.801Z",
+        "checkedAt": "2027-01-01T13:20:19.405Z",
         "sourceUrl": "https://www.nofrills.ca/en/chopped-spinach/p/20611796_EA",
         "image": "https://digital.loblaws.ca/PCX/20611796_EA/en/1/20611796_en_front_1200.png"
       },
@@ -917,7 +923,7 @@
         "wasPrice": 5.99,
         "onSale": true,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:50.484Z",
+        "checkedAt": "2027-01-01T13:20:11.131Z",
         "sourceUrl": "https://www.nofrills.ca/en/fresh-kiwi-fruit/p/21099138001_EA",
         "image": "https://digital.loblaws.ca/PCX/21099138001_EA/en/1/21099138001_en_front_1200.png"
       },
@@ -944,7 +950,7 @@
         "parsedMassKg": 0.102,
         "price": 1.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:56.396Z",
+        "checkedAt": "2027-01-01T13:20:17.039Z",
         "sourceUrl": "https://www.nofrills.ca/en/vanilla-instant-pudding-mix/p/20307001001_EA",
         "image": "https://digital.loblaws.ca/PCX/20307001001_EA/en/1/20307001001_en_front_v2_1200.png"
       },
@@ -961,7 +967,7 @@
         "packageSize": "270 ea, $0.05/1ea",
         "price": 14.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:56.848Z",
+        "checkedAt": "2027-01-01T13:20:17.535Z",
         "sourceUrl": "https://www.nofrills.ca/en/sandwich-bags-with-grip-n-seal-technology/p/21196100_EA",
         "image": "https://digital.loblaws.ca/PCX/21196100_EA/en/1/21196100_en_1_v1_1200.png"
       },
@@ -979,7 +985,7 @@
         "parsedMassKg": 2.3,
         "price": 3.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:59.304Z",
+        "checkedAt": "2027-01-01T13:20:19.919Z",
         "sourceUrl": "https://www.nofrills.ca/en/cubed-ice/p/21467229_EA",
         "image": "https://digital.loblaws.ca/PCX/21467229_EA/en/1/76367900023_enfr_front_centre_marketing_GS1_Ecommerce_1200.png"
       },
@@ -1065,7 +1071,7 @@
         "parsedMassKg": 2,
         "price": 14.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:49:59.805Z",
+        "checkedAt": "2027-01-01T13:20:20.391Z",
         "sourceUrl": "https://www.nofrills.ca/en/naturally-imperfect-frozen-pineapple-pieces/p/21289951_EA",
         "image": "https://digital.loblaws.ca/PCX/21289951_EA/en/1/21289951_en_front_v1_1200.png"
       },
@@ -1110,11 +1116,13 @@
         "productId": "21297831_EA",
         "name": "No Name Everything Bagels",
         "brand": "No Name",
-        "packageSize": "480 g, $0.52/100g",
+        "packageSize": "480 g, $0.47/100g",
         "parsedMassKg": 0.48,
-        "price": 2.49,
+        "price": 2.25,
+        "wasPrice": 2.49,
+        "onSale": true,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:00.304Z",
+        "checkedAt": "2027-01-01T13:20:20.841Z",
         "sourceUrl": "https://www.nofrills.ca/en/everything-bagels/p/21297831_EA",
         "image": "https://digital.loblaws.ca/PCX/21297831_EA/en/1/21297831_en_front_1200.png"
       },
@@ -1161,7 +1169,7 @@
         "parsedMassKg": 0.37,
         "price": 3,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:00.817Z",
+        "checkedAt": "2027-01-01T13:20:21.305Z",
         "sourceUrl": "https://www.nofrills.ca/en/sourdough-baguette/p/21638046_EA",
         "image": "https://digital.loblaws.ca/PCX/21638046_EA/en/1/21638046_en_front_v1_1200.png"
       },
@@ -1188,7 +1196,7 @@
         "parsedMassKg": 2,
         "price": 6.49,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:01.750Z",
+        "checkedAt": "2027-01-01T13:20:21.750Z",
         "sourceUrl": "https://www.nofrills.ca/en/bartlett-pear-2-l/p/21111368001_EA",
         "image": "https://digital.loblaws.ca/PCX/21111368001_EA/en/1/21111368001_enfr_front_v1_1200.png"
       },
@@ -1213,7 +1221,7 @@
         "packageSize": "1 ea, $3.99/1ea",
         "price": 3.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:02.283Z",
+        "checkedAt": "2027-01-01T13:20:22.258Z",
         "sourceUrl": "https://www.nofrills.ca/en/cantaloupe/p/20167017001_EA",
         "image": "https://digital.loblaws.ca/PCX/20167017001_EA/en/1/20167017001_en_front_1200.png"
       },
@@ -1230,7 +1238,7 @@
         "packageSize": "1 ea, $2.99/1ea",
         "price": 2.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:02.823Z",
+        "checkedAt": "2027-01-01T13:20:22.671Z",
         "sourceUrl": "https://www.nofrills.ca/en/celery-stalks/p/20163119001_EA",
         "image": "https://digital.loblaws.ca/PCX/20163119001_EA/en/1/20163119001_en_front_1200.png"
       },
@@ -1281,11 +1289,9 @@
         "brand": "President's Choice",
         "packageSize": "28 g",
         "parsedMassKg": 0.028,
-        "price": 2,
-        "wasPrice": 3,
-        "onSale": true,
+        "price": 3,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:03.319Z",
+        "checkedAt": "2027-01-01T13:20:23.118Z",
         "sourceUrl": "https://www.nofrills.ca/en/cilantro/p/21184810_EA",
         "image": "https://digital.loblaws.ca/PCX/21184810_EA/en/1/21184810_en_front_1200.png"
       },
@@ -1333,7 +1339,7 @@
         "parsedMassKg": 5.436,
         "price": 11.49,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:03.779Z",
+        "checkedAt": "2027-01-01T13:20:23.561Z",
         "sourceUrl": "https://www.nofrills.ca/en/cottage-cheese-0-01/p/21387030_EA",
         "image": "https://digital.loblaws.ca/PCX/21387030_EA/en/1/1435300051_en_front_centre_marketing_GS1_Ecommerce_1200.png"
       },
@@ -1360,7 +1366,7 @@
         "parsedMassKg": 1.37,
         "price": 39,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:04.340Z",
+        "checkedAt": "2027-01-01T13:20:24.033Z",
         "sourceUrl": "https://www.nofrills.ca/en/cream-cheese-bars/p/20671277_EA",
         "image": "https://digital.loblaws.ca/PCX/20671277_EA/en/1/20671277_en_front_v1_1200.png"
       },
@@ -1379,7 +1385,7 @@
         "parsedMassKg": 1,
         "price": 3.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:04.957Z",
+        "checkedAt": "2027-01-01T13:20:24.606Z",
         "sourceUrl": "https://www.nofrills.ca/en/natural-dark-brown-sugar/p/20169394_EA",
         "image": "https://digital.loblaws.ca/PCX/20169394_EA/en/1/5889165231_enfr_front_centre_marketing_GS1_Ecommerce_1200.png"
       },
@@ -1422,7 +1428,7 @@
         "parsedMassKg": 0.9,
         "price": 2,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:05.429Z",
+        "checkedAt": "2027-01-01T13:20:25.074Z",
         "sourceUrl": "https://www.nofrills.ca/en/fettuccine/p/20315613007_EA",
         "image": "https://digital.loblaws.ca/PCX/20315613007_EA/en/1/20315613007_en_front_1200.png"
       },
@@ -1471,7 +1477,7 @@
         "parsedMassKg": 0.227,
         "price": 8.01,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:05.959Z",
+        "checkedAt": "2027-01-01T13:20:25.525Z",
         "sourceUrl": "https://www.nofrills.ca/en/fresh-mozzarella/p/21632629_EA",
         "image": "https://digital.loblaws.ca/PCX/21632629_EA/en/1/6820086398_enfr_front_centre_marketing_A_1_GS1_Ecommerce_1200.png"
       },
@@ -1506,7 +1512,7 @@
         "parsedMassKg": 0.4,
         "price": 4.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:06.474Z",
+        "checkedAt": "2027-01-01T13:20:26.070Z",
         "sourceUrl": "https://www.nofrills.ca/en/frozen-butternut-squash-chunks-organic/p/21004391_EA",
         "image": "https://digital.loblaws.ca/PCX/21004391_EA/en/1/21004391_enfr_front_v1_1200.png"
       },
@@ -1548,7 +1554,7 @@
         "parsedMassKg": 0.2,
         "price": 4.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:07.150Z",
+        "checkedAt": "2027-01-01T13:20:26.576Z",
         "sourceUrl": "https://www.nofrills.ca/en/physalis-gooseberries/p/20845869_EA",
         "image": "https://digital.loblaws.ca/PCX/20845869_EA/en/1/20845869_en_front_1200.png"
       },
@@ -1567,7 +1573,7 @@
         "parsedMassKg": 1.81,
         "price": 10.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:07.646Z",
+        "checkedAt": "2027-01-01T13:20:27.011Z",
         "sourceUrl": "https://www.nofrills.ca/en/granny-smith-apples-4-lb-bag/p/20128645001_EA",
         "image": "https://digital.loblaws.ca/PCX/20128645001_EA/en/1/20128645001_en_front_1200.png"
       },
@@ -1610,7 +1616,7 @@
         "parsedMassKg": 1.36,
         "price": 30.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:08.152Z",
+        "checkedAt": "2027-01-01T13:20:28.107Z",
         "sourceUrl": "https://www.nofrills.ca/en/ricotta-cheese/p/20276046_EA",
         "image": "https://digital.loblaws.ca/PCX/20276046_EA/en/1/20276046_en_front_1200.png"
       },
@@ -1629,7 +1635,7 @@
         "parsedMassKg": 0.34,
         "price": 17.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:08.674Z",
+        "checkedAt": "2027-01-01T13:20:28.591Z",
         "sourceUrl": "https://www.nofrills.ca/en/sliced-cheese/p/20164279_EA",
         "image": "https://digital.loblaws.ca/PCX/20164279_EA/en/1/20164279_en_front_1200.png"
       },
@@ -1648,7 +1654,7 @@
         "parsedMassKg": 0.45,
         "price": 4.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:09.195Z",
+        "checkedAt": "2027-01-01T13:20:29.082Z",
         "sourceUrl": "https://www.nofrills.ca/en/raw-sunflower-seeds-shelled/p/20559162_EA",
         "image": "https://digital.loblaws.ca/PCX/20559162_EA/en/1/20559162_en_front_1200.png"
       },
@@ -1662,12 +1668,10 @@
       "offer": {
         "productId": "20045276001_EA",
         "name": "Honeydew Melon",
-        "packageSize": "1 ea, $3.99/1ea",
-        "price": 3.99,
-        "wasPrice": 5.99,
-        "onSale": true,
+        "packageSize": "1 ea, $6.50/1ea",
+        "price": 6.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:09.886Z",
+        "checkedAt": "2027-01-01T13:20:29.565Z",
         "sourceUrl": "https://www.nofrills.ca/en/honeydew-melon/p/20045276001_EA",
         "image": "https://digital.loblaws.ca/PCX/20045276001_EA/en/1/20045276001_en_front_1200.png"
       },
@@ -1686,7 +1690,7 @@
         "parsedMassKg": 0.2,
         "price": 9,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:10.404Z",
+        "checkedAt": "2027-01-01T13:20:30.151Z",
         "sourceUrl": "https://www.nofrills.ca/en/kosher-instant-coffee/p/20081513_EA",
         "image": "https://digital.loblaws.ca/PCX/20081513_EA/en/1/20081513_en_front_1200.png"
       },
@@ -1711,7 +1715,7 @@
         "packageSize": "$11.00/1kg $4.99/1lb",
         "price": 0.55,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:10.863Z",
+        "checkedAt": "2027-01-01T13:20:30.621Z",
         "sourceUrl": "https://www.nofrills.ca/en/jalapeno-peppers/p/20088387001_KG",
         "image": "https://digital.loblaws.ca/PCX/20088387001_KG/en/1/20088387001_en_front_1200.png"
       },
@@ -1726,11 +1730,11 @@
         "productId": "21673921001_EA",
         "name": "No Name Naturally Imperfect Limes",
         "brand": "No Name",
-        "packageSize": "680 g, $0.88/100g",
+        "packageSize": "680 g, $0.74/100g",
         "parsedMassKg": 0.68,
-        "price": 6,
+        "price": 5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:11.315Z",
+        "checkedAt": "2027-01-01T13:20:31.213Z",
         "sourceUrl": "https://www.nofrills.ca/en/naturally-imperfect-limes/p/21673921001_EA",
         "image": "https://digital.loblaws.ca/PCX/21673921001_EA/en/1/21673921001_en_front_1200.png"
       },
@@ -1762,7 +1766,7 @@
         "parsedMassKg": 1.304,
         "price": 23,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:11.933Z",
+        "checkedAt": "2027-01-01T13:20:31.652Z",
         "sourceUrl": "https://www.nofrills.ca/en/kosher-pizza-bagel-18-pack/p/21055692_EA",
         "image": "https://digital.loblaws.ca/PCX/21055692_EA/en/1/21055692_en_front_1200.png"
       },
@@ -1829,7 +1833,7 @@
         "parsedMassKg": 0.261,
         "price": 3,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:12.413Z",
+        "checkedAt": "2027-01-01T13:20:32.171Z",
         "sourceUrl": "https://www.nofrills.ca/en/oreo-double-stuf-sandwich-cookies/p/21358406_EA",
         "image": "https://digital.loblaws.ca/PCX/21358406_EA/en/1/21358406_en_front_v1_1200.png"
       },
@@ -1851,12 +1855,10 @@
       "offer": {
         "productId": "20139141001_EA",
         "name": "Italian Parsley",
-        "packageSize": "1 ea, $1.99/1ea",
-        "price": 1.99,
-        "wasPrice": 2.49,
-        "onSale": true,
+        "packageSize": "1 ea, $2.49/1ea",
+        "price": 2.49,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:12.875Z",
+        "checkedAt": "2027-01-01T13:20:32.655Z",
         "sourceUrl": "https://www.nofrills.ca/en/italian-parsley/p/20139141001_EA",
         "image": "https://digital.loblaws.ca/PCX/20139141001_EA/en/1/20139141001_en_front_1200.png"
       },
@@ -1888,7 +1890,7 @@
         "parsedMassKg": 0.9,
         "price": 2,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:13.482Z",
+        "checkedAt": "2027-01-01T13:20:33.218Z",
         "sourceUrl": "https://www.nofrills.ca/en/penne-rigate-pasta/p/20315613006_EA",
         "image": "https://digital.loblaws.ca/PCX/20315613006_EA/en/1/20315613006_en_front_v3_1200.png"
       },
@@ -1989,7 +1991,7 @@
         "wasPrice": 2.49,
         "onSale": true,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:14.927Z",
+        "checkedAt": "2027-01-01T13:20:34.738Z",
         "sourceUrl": "https://www.nofrills.ca/en/pomegranate/p/20134767001_EA",
         "image": "https://digital.loblaws.ca/PCX/20134767001_EA/en/1/20134767001_en_front_1200.png"
       },
@@ -2008,7 +2010,7 @@
         "parsedMassKg": 0.5,
         "price": 2.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:15.385Z",
+        "checkedAt": "2027-01-01T13:20:35.158Z",
         "sourceUrl": "https://www.nofrills.ca/en/kosher-maison-puff-pastry-dough/p/20072329_EA",
         "image": "https://assets.loblaws.ca/pcx_bronx_fe_assets/images/common/coming-soon-en-web.png"
       },
@@ -2120,7 +2122,7 @@
         "wasPrice": 6.99,
         "onSale": true,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:15.926Z",
+        "checkedAt": "2027-01-01T13:20:35.662Z",
         "sourceUrl": "https://www.nofrills.ca/en/red-onion/p/21614337001_EA",
         "image": "https://digital.loblaws.ca/PCX/21614337001_EA/en/1/21614337001_en_front_1200.png"
       },
@@ -2138,7 +2140,7 @@
         "parsedMassKg": 0.454,
         "price": 2.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:16.435Z",
+        "checkedAt": "2027-01-01T13:20:36.179Z",
         "sourceUrl": "https://www.nofrills.ca/en/radish/p/20175513001_EA",
         "image": "https://digital.loblaws.ca/PCX/20175513001_EA/en/1/20175513001_en_front_1200.png"
       },
@@ -2165,10 +2167,12 @@
       "offer": {
         "productId": "20159199001_KG",
         "name": "Red Seedless Grapes",
-        "packageSize": "$8.80/1kg $3.99/1lb",
-        "price": 8.71,
+        "packageSize": "$4.39/1kg $1.99/1lb",
+        "price": 4.35,
+        "wasPrice": 8.71,
+        "onSale": true,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:16.903Z",
+        "checkedAt": "2027-01-01T13:20:36.639Z",
         "sourceUrl": "https://www.nofrills.ca/en/red-seedless-grapes/p/20159199001_KG",
         "image": "https://digital.loblaws.ca/PCX/20159199001_KG/en/1/20159199001_en_front_v2_1200.png"
       },
@@ -2191,13 +2195,11 @@
         "productId": "21433205_C06",
         "name": "San Pellegrino Aranciata Italian Sparkling Fruit Beverage",
         "brand": "San Pellegrino",
-        "packageSize": "6x330.0 ml, $0.25/100ml",
+        "packageSize": "6x330.0 ml, $0.35/100ml",
         "parsedMassKg": 1.98,
-        "price": 5,
-        "wasPrice": 6.75,
-        "onSale": true,
+        "price": 7,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:17.381Z",
+        "checkedAt": "2027-01-01T13:20:37.158Z",
         "sourceUrl": "https://www.nofrills.ca/en/aranciata-italian-sparkling-fruit-beverage/p/21433205_C06",
         "image": "https://digital.loblaws.ca/PCX/21433205_C06/en/1/21433205_en_front_v1_1200.png"
       },
@@ -2216,7 +2218,7 @@
         "parsedMassKg": 0.142,
         "price": 8.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:17.856Z",
+        "checkedAt": "2027-01-01T13:20:37.605Z",
         "sourceUrl": "https://www.nofrills.ca/en/schtark-sliced-cheese-3-cheese-blend/p/20671472_EA",
         "image": "https://digital.loblaws.ca/PCX/20671472_EA/en/1/20671472_en_front_1200.png"
       },
@@ -2235,7 +2237,7 @@
         "parsedMassKg": 0.9,
         "price": 15.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:18.330Z",
+        "checkedAt": "2027-01-01T13:20:38.048Z",
         "sourceUrl": "https://www.nofrills.ca/en/shredded-cheddar-and-monterey-jack-cheese-blend-cl/p/20309769_EA",
         "image": "https://digital.loblaws.ca/PCX/20309769_EA/en/1/20309769_en_front_1200.png"
       },
@@ -2250,11 +2252,13 @@
         "productId": "21082491_EA",
         "name": "No Name Shredded Mozzarella",
         "brand": "No Name",
-        "packageSize": "320 g, $1.81/100g",
+        "packageSize": "320 g, $1.72/100g",
         "parsedMassKg": 0.32,
-        "price": 5.79,
+        "price": 5.5,
+        "wasPrice": 5.79,
+        "onSale": true,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:18.826Z",
+        "checkedAt": "2027-01-01T13:20:38.681Z",
         "sourceUrl": "https://www.nofrills.ca/en/shredded-mozzarella/p/21082491_EA",
         "image": "https://digital.loblaws.ca/PCX/21082491_EA/en/1/21082491_en_front_v1_1200.png"
       },
@@ -2295,7 +2299,7 @@
         "parsedMassKg": 0.227,
         "price": 2.49,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:19.302Z",
+        "checkedAt": "2027-01-01T13:20:39.132Z",
         "sourceUrl": "https://www.nofrills.ca/en/sliced-white-mushrooms/p/20743653_EA",
         "image": "https://digital.loblaws.ca/PCX/20743653_EA/en/1/20743653_en_front_1200.png"
       },
@@ -2321,7 +2325,7 @@
         "wasPrice": 2.79,
         "onSale": true,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:19.868Z",
+        "checkedAt": "2027-01-01T13:20:39.603Z",
         "sourceUrl": "https://www.nofrills.ca/en/sour-cream/p/20299657_EA",
         "image": "https://digital.loblaws.ca/PCX/20299657_EA/en/1/20299657_en_front_v1_1200.png"
       },
@@ -2380,7 +2384,7 @@
         "parsedMassKg": 0.675,
         "price": 3.49,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:20.337Z",
+        "checkedAt": "2027-01-01T13:20:40.072Z",
         "sourceUrl": "https://www.nofrills.ca/en/sourdough-loaf/p/21740604_EA",
         "image": "https://digital.loblaws.ca/PCX/21740604_EA/en/1/21740604_en_1_1200.png"
       },
@@ -2431,7 +2435,7 @@
         "parsedMassKg": 0.2,
         "price": 14.5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:20.799Z",
+        "checkedAt": "2027-01-01T13:20:40.516Z",
         "sourceUrl": "https://www.nofrills.ca/en/goat-cheese/p/20172542_EA",
         "image": "https://digital.loblaws.ca/PCX/20172542_EA/en/1/20172542_en_front_v1_1200.png"
       },
@@ -2457,7 +2461,7 @@
         "packageSize": "8 ea, $0.38/1ea",
         "price": 3,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:21.279Z",
+        "checkedAt": "2027-01-01T13:20:40.955Z",
         "sourceUrl": "https://www.nofrills.ca/en/mini-silicone-tongs-green/p/21684802_EA",
         "image": "https://digital.loblaws.ca/PCX/21684802_EA/en/1/21684802_en_front_1200.png"
       },
@@ -2484,7 +2488,7 @@
         "parsedMassKg": 1.36,
         "price": 5,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:21.723Z",
+        "checkedAt": "2027-01-01T13:20:41.415Z",
         "sourceUrl": "https://www.nofrills.ca/en/100-fresh-pressed-juice-apple-juice/p/21677467_EA",
         "image": "https://digital.loblaws.ca/PCX/21677467_EA/en/1/21677467_enfr_front_1200.png"
       },
@@ -2511,7 +2515,7 @@
         "parsedMassKg": 2,
         "price": 5.49,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:22.270Z",
+        "checkedAt": "2027-01-01T13:20:41.941Z",
         "sourceUrl": "https://www.nofrills.ca/en/markdale-creamery-vanilla-ice-cream/p/20315236001_EA",
         "image": "https://digital.loblaws.ca/PCX/20315236001_EA/en/1/6294200001_enfr_front_centre_marketing_A_1_GS1_Ecommerce_1200.png"
       },
@@ -2645,7 +2649,7 @@
         "packageSize": "$11.00/1kg $4.99/1lb",
         "price": 2.53,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:22.734Z",
+        "checkedAt": "2027-01-01T13:20:42.393Z",
         "sourceUrl": "https://www.nofrills.ca/en/greenhouse-peppers-yellow/p/20141814001_KG",
         "image": "https://digital.loblaws.ca/PCX/20141814001_KG/en/1/20141814001_en_front_1200.png"
       },
@@ -2664,7 +2668,7 @@
         "parsedMassKg": 4.54,
         "price": 7.99,
         "confidence": "exact",
-        "checkedAt": "2026-12-31T12:50:23.249Z",
+        "checkedAt": "2027-01-01T13:20:42.822Z",
         "sourceUrl": "https://www.nofrills.ca/en/yellow-onions-10-lb-bag/p/20600991001_EA",
         "image": "https://digital.loblaws.ca/PCX/20600991001_EA/en/1/20600991001_en_front_v1_1200.png"
       },
@@ -2688,7 +2692,7 @@
       "alternates": []
     }
   ],
-  "updatedAt": "2026-12-31T12:50:23.803Z",
+  "updatedAt": "2027-01-01T13:20:43.271Z",
   "matched": 83,
   "itemCount": 134
 }
